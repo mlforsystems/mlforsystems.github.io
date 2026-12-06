@@ -23,7 +23,7 @@ site_title: ML For Systems
           </tr>
           <tr>
             <td style="text-align: right; white-space: nowrap; font-size: 15px;">9:10–9:55 AM</td>
-            <td style="text-align: left"><a href="index.html#partha_bio"><b>Keynote:</b> Parthasarathy (Partha) Ranganathan</a> (<i>Google</i>)</td>
+            <td style="text-align: left"><a href="index.html#partha_bio"><b>Keynote:</b> Parthasarathy (Partha) Ranganathan</a> (<i>Google</i>)<br/>Centaurs at the Portal: Codesign Powering the Intelligence Era</td>
           </tr>
           <tr>
             <td style="text-align: right; white-space: nowrap; font-size: 15px;">9:55–10:25 AM</td>
@@ -51,7 +51,7 @@ site_title: ML For Systems
           </tr>
           <tr>
             <td style="text-align: right; white-space: nowrap; font-size: 15px;">2:15–2:45 PM</td>
-            <td style="text-align: left"><a href="index.html#aditya_bio"><b>Invited:</b> Aditya Akella</a> (<i>UT Austin</i>)<br/>Dependable Adaptation for Real-World AI-Driven Systems</td>
+            <td style="text-align: left"><a href="index.html#aditya_bio"><b>Invited:</b> Aditya Akella</a> (<i>UT Austin</i>)<br/>Towards a Learning-Directed Operating System</td>
           </tr>
           <tr>
             <td style="text-align: right; white-space: nowrap; font-size: 15px;">2:45–3:00 PM</td>
