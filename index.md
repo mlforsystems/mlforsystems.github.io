@@ -4,92 +4,131 @@ site_description: Workshop on ML for Systems at NeurIPS 2026, December 12, Inter
 mini_site_description: Workshop on ML for Systems at NeurIPS '26, Dec 12, MR C4.5
 site_title: ML For Systems
 ---
-<!-- <div class="speaker_section">
+<div class="speaker_section">
   <div class="inner clearfix">
     <section class="main-content">
       <h2 id="speakers">Speakers</h2>
-	    <div class="speaker-bio" id="azalia_bio">
-			<div class="img-holder" style="background-image: url(/assets/images/speakers/azalia_mirhoseini.jpg)"></div>
-			<div>
-				<h3 class="keynote-speaker">Azalia Mirhoseini</h3>
-                <h5 class="keynote-speaker">Keynote Speaker</h5>
-                <h3>Self-improving AI and the Future of Computing Systems</h3>
-				<p>Azalia Mirhoseini is an Assistant Professor of Computer Science and founder of Scaling Intelligence Lab at Stanford University. Her lab develops scalable and self-improving AI systems and methodologies towards the goal of advancing artificial general intelligence. She has spent several years in industry AI labs, including Google Brain, Anthropic, and Google DeepMind. Her past work includes Mixture-of-Experts (MoE) neural architectures, now commonly used in leading generative AI models; AlphaChip, a pioneering work on deep reinforcement learning for layout optimization used in the design of advanced chips like AI accelerators (TPUs) and data center CPUs; and research on inference-time scaling laws. Her research has been recognized through the MIT Technology Review 35 Under 35 Award, Okawa Foundation Research Award, Best ECE Thesis Award at Rice University, publications in flagship venues such as Nature, and coverage by various media outlets, including MIT Technology Review, IEEE Spectrum, The Verge, The Times, ZDNet, VentureBeat, and WIRED.</p>
-			</div>
+      <div class="speaker-bio" id="partha_bio">
+        <div class="img-holder" style="background-image: url(/assets/images/speakers/partha_ranganathan.png); background-position: center 20%;"></div>
+        <div>
+          <h3 class="keynote-speaker">Parthasarathy (Partha) Ranganathan</h3>
+          <h5 class="keynote-speaker">Keynote Speaker; Panelist</h5>
+          <h3>Centaurs at the Portal: Codesign Powering the Intelligence Era</h3>
+          <p><b>Abstract:</b> Artificial intelligence (AI) has emerged as the defining "space age" of our decade, and the underlying computing infrastructure has been the "rocket engine" powering these moonshots. In this talk, we will discuss how we can go beyond systems for AI to AI for systems, using AI to optimize AI. We will explore codesign across human ingenuity and AI to build the next generation of vertically integrated innovations in AI infrastructure, ranging from physical data centers and hardware to software and cloud solutions. We will also highlight our learnings thus far and look ahead to the cross-disciplinary collaboration that will be needed.</p>
+          <p><b>Bio:</b> Partha Ranganathan is currently a VP, technical Fellow at Google where he is driving next-generation computing systems for the AI-era. He has pioneered numerous impactful innovations touching billions of users, including widely-adopted ideas across all mobile and cloud systems. He has published 100+ papers, is the co-author on the popular "Datacenter as a Computer" textbook, and is a co-inventor on 125+ patents. He has been recognized with numerous awards; notably: top 35 young innovators in the world by MIT Tech Review, top-15 enterprise technology rock star by Business Insider, IEEE &amp; ACM Fellow, and Rice University &amp; IIT Madras distinguished alumni awards. Fun fact: Partha is one of few computer scientists to also have an Emmy award!</p>
         </div>
-        <div class="speaker-bio" id="stoica_bio">
-			<div class="img-holder" style="background-image: url(/assets/images/speakers/ion_stoica.png)"></div>
-			<div>
-				<h3 class="keynote-speaker">Ion Stoica</h3>
-                <h5 class="keynote-speaker">Keynote</h5>
-                <h3> How AI is Disrupting Systems Research</h3>
-				<p> Ion Stoica is a Professor in the EECS Department and holds the Xu Bao Chancellor Chair at the University of California, Berkeley. He is the Director of the Sky Computing Lab and the Executive Chairman of Databricks and Anyscale. His current research focuses on AI systems and cloud computing, and his work includes numerous open-source projects such as vLLM, SGLang, Chatbot Arena, SkyPilot, Ray, and Apache Spark. He is a Member of the National Academy of Engineering, an Honorary Member of the Romanian Academy, and an ACM Fellow. He has also co-founded several companies, including LMArena (2025), Anyscale (2019), Databricks (2013), and Conviva (2006).
-				</p>
-			</div>
-        </div>
-        <div class="speaker-bio" id="wang_bio">
-			<div class="img-holder" style="background-image: url(/assets/images/speakers/hanson_wang.png)"></div>
-			<div>
-				<h3 class="keynote-speaker">Hanson Wang</h3>
-                <h5 class="keynote-speaker">Invited Talk</h5>
-                <h3>Coding Agents at Scale with OpenAI Codex</h3>
-				<p>Hanson Wang is a research engineer at OpenAI, where he focuses on the Codex models integrated into ChatGPT. With Codex, users can delegate coding tasks to parallel agents working autonomously in the cloud to analyze the codebase and generate pull requests. Hanson worked on training the first codex-1 model launched in May and has been continuously iterating on the model since then. Prior to joining OpenAI, he co-founded a startup building AI analyst agents, and worked on ML infrastructure at Meta. Hanson holds a degree in Computer Science from the University of Waterloo.
-				</p>
-			</div>
-        </div>
-        <div class="speaker-bio" id="grover_bio">
-				<div class="img-holder" style="background-image: url(/assets/images/speakers/vinod_grover.jpg)"></div>
-				<div>
-					<h3 class="keynote-speaker">Vinod Grover</h3>
+      </div>
+      <div class="speaker-bio" id="ansel_bio">
+        <div class="img-holder" style="background-image: url(/assets/images/speakers/jason_ansel.png); background-position: center 20%;"></div>
+        <div>
+          <h3 class="keynote-speaker">Jason Ansel</h3>
           <h5 class="keynote-speaker">Invited Talk</h5>
-                    <h3>The Essence of CUDA and AI for GPUs</h3>
-					<p>Vinod Grover is a Sr. Distinguished Engineer at NVIDIA, where he has worked since 2007. He led the team that created the CUDA C++ language and compiler, helping make GPU computing faster and easier across many fields. Since 2017, he has applied language and compiler ideas to accelerate deep-learning models, leading a small group focused on performance and developer productivity. He also continues to advance GPU architectures and the CUDA programming model. Previously, he held engineering, research, and management roles at Sun Microsystems and Microsoft. He holds a bachelor’s in physics from IIT Delhi and a master’s in computer science from Syracuse University.
-					</p>
-				</div>
+          <h3>High-Level Kernel Programming Meets Agents and Megakernels</h3>
+          <p>Jason Ansel works on PyTorch at Meta, where he started TorchDynamo and TorchInductor, the compiler technologies at the heart of PyTorch 2.0. His recent work includes Helion, a Python-embedded language for developing portable, high-performance machine learning kernels. Before Meta, he helped build a deep learning platform at GoDaddy, which he joined through its acquisition of Locu. He received his PhD from MIT CSAIL, where he developed OpenTuner, an extensible autotuning framework, and PetaBricks, a programming language that exposes algorithmic choices to an autotuner.</p>
         </div>
-            <div class="speaker-bio" id="yadwakar_bio">
-				<div class="img-holder" style="background-image: url(/assets/images/speakers/neeraja_yadwadkar.png)"></div>
-				<div>
-					<h3 class="keynote-speaker">Neeraja Yadwadkar </h3>
+      </div>
+      <div class="speaker-bio" id="saibal_bio">
+        <div class="img-holder" style="background-image: url(/assets/images/speakers/saibal_mukhopadhyay.jpg)"></div>
+        <div>
+          <h3 class="keynote-speaker">Saibal Mukhopadhyay</h3>
+          <h5 class="keynote-speaker">Invited Talk; Panelist</h5>
+          <h3>Physical Intelligence: Algorithm to Hardware</h3>
+          <p>Saibal Mukhopadhyay is the Joseph M. Pettit Professor of Electrical and Computer Engineering at Georgia Tech and director of CogniSense, an SRC/DARPA research center on cognitive multispectral sensing. His research integrates algorithms, architectures, circuits and emerging technologies to build intelligent, energy-efficient and secure systems. He earned his PhD from Purdue University in 2006. An IEEE Fellow, he has received the NSF CAREER Award, the Office of Naval Research Young Investigator Award, and multiple best paper awards. His research has resulted in more than 300 peer-reviewed publications and five US patents.</p>
+        </div>
+      </div>
+      <div class="speaker-bio" id="behnam_bio">
+        <div class="img-holder" style="background-image: url(/assets/images/speakers/behnam_neyshabur.jpg)"></div>
+        <div>
+          <h3 class="keynote-speaker">Behnam Neyshabur</h3>
+          <h5 class="keynote-speaker">Fireside Chat</h5>
+          <p>Behnam Neyshabur is Co-Founder and CEO of Mirendil, an AI research company on a mission to accelerate science and technology by democratizing frontier AI R&amp;D. Before that, he was a Research Scientist at Anthropic and Google. Earlier in his career, he spent close to a decade trying to understand generalization in deep learning, with no luck.</p>
+        </div>
+      </div>
+      <div class="speaker-bio" id="aditya_bio">
+        <div class="img-holder" style="background-image: url(/assets/images/speakers/aditya_akella.jpg)"></div>
+        <div>
+          <h3 class="keynote-speaker">Aditya Akella</h3>
           <h5 class="keynote-speaker">Invited Talk</h5>
-                    <h3>Systemic Implications of AI/ML for Systems</h3>
-					<p>Neeraja J. Yadwadkar is an assistant professor in the department of ECE at UT Austin. She is a Cloud Computing Systems researcher, with a strong background in Machine Learning (ML). Her works straddle the boundaries of Systems and ML. Specifically, advances in systems, machine learning, and hardware architectures are about to launch a new era in which we can use the entire cloud as a computer. On the other hand, new ML techniques are being developed for solving complex resource management problems in systems. Similarly, systems research is getting influenced by properties of emerging ML algorithms, and evolving hardware architectures.  Bridging these complementary fields, her research focuses on using and developing ML techniques for systems, and building systems for ML.
-					</p>
-				</div>
+          <h3>Towards a Learning-Directed Operating System</h3>
+          <p><b>Abstract:</b> Modern applications run on increasingly heterogeneous and dynamic platforms, yet today’s operating systems (OSes) still rely on rigid, locally optimized techniques that are manually designed, weakly coordinated, and slow to adapt. As a result, even when resources are plentiful, performance and tail latency are often dominated by poor policy choices rather than fundamental hardware limits.</p>
+          <p>To address this, we are building LDOS, a Learning-Directed Operating System that treats decision-making design as a data-driven, system-wide optimization problem. In contrast to Linux, where mechanisms and policies are tightly entangled and global system state is difficult to observe or act upon, LDOS is designed from the ground up to expose rich observability, support fast feedback loops, and enable coordinated and trustworthy machine-learned control.</p>
+          <p>This talk describes the main pillars of the LDOS approach. I will first describe UNUM, which constructs system-wide state embeddings to enable higher-quality and coordinated policy decisions. I will then introduce Darwin, a family of techniques that make ML-driven decision-making practical by balancing instance-optimal decisions with generalization and runtime overhead. Next, I will present C3, a framework that enforces system-wide and tail-latency guarantees despite learned, adaptive control. The talk will conclude with the core design principles behind LDOS’s clean-slate prototype and an overview of its current status.</p>
+          <p><b>Bio:</b> Aditya Akella is a Professor and Regents Chair in Computer Sciences at UT Austin and a Research Scientist at Meta. His research focuses on computer systems and their intersection with machine learning and formal methods. He leads the NSF CISE Expedition on Learning-Directed Operating Systems and serves as Founding Director of the InfraAI @ UT Center. Aditya’s work has influenced the infrastructure of large-scale online services and has been recognized with honors including ACM Fellow, SIGCOMM and IMC Test of Time Awards, the SIGCOMM Rising Star Award, the IRTF Applied Networking Research Prize, the NSF CAREER Award, and multiple best paper awards.</p>
         </div>
-		   <div class="speaker-bio" id="arya_bio">
-				<div class="img-holder" style="background-image: url(/assets/images/speakers/rahul_arya.png)"></div>
-				<div>
-					<h3 class="keynote-speaker">Rahul Arya</h3>
+      </div>
+      <div class="speaker-bio" id="katherine_bio">
+        <div class="img-holder" style="background-image: url(/assets/images/speakers/katherine_lee.jpg)"></div>
+        <div>
+          <h3 class="keynote-speaker">Katherine Lee</h3>
           <h5 class="keynote-speaker">Invited Talk</h5>
-                    <h3>Advances in LLM Serving Efficiency at Scale</h3>
-					<p>Rahul Arya is a research engineer at Google DeepMind contributing to the training and inference performance of Gemini models. He previously worked on the XLA:TPU compiler.
-					</p>
-				</div>
+          <h3>Security in the Age of Agentic AI</h3>
+          <p>Katherine is a researcher at OpenAI. Her work has provided essential empirical evidence and measurement for grounding discussions around concerns that language models infringe copyright, and about how language models can respect an individual's right to privacy and control of their data. Additionally, she has developed large language models (T5), developed methods of reducing memorization, and studied the impact of data curation on model development. Her work has been highly awarded at venues like NeurIPS, ICML, ICLR, and USENIX.</p>
         </div>
-		 <div class="speaker-bio" id="patel_bio">
-				<div class="img-holder" style="background-image: url(/assets/images/speakers/jason_ansel.png)"></div>
-				<div>
-					<h3 class="keynote-speaker">Jason Ansel</h3>
+      </div>
+      <div class="speaker-bio" id="azalia_bio">
+        <div class="img-holder" style="background-image: url(/assets/images/speakers/azalia_mirhoseini.jpg)"></div>
+        <div>
+          <h3 class="keynote-speaker">Azalia Mirhoseini</h3>
           <h5 class="keynote-speaker">Invited Panelist</h5>
-                    <h3>Will Agentic AI Systems Replace System Developers?</h3>
-					<p>Jason Ansel is a Research Scientist at Meta AI and a technical lead for PyTorch compilers. He started the TorchDynamo and TorchInductor projects, which bring flexible graph capture and a high performance compiler to PyTorch 2. He received a Ph.D. from MIT and has over 15 years of experience in machine learning, compilers, and programming languages.
-					</p>
-				</div>
+          <p>Azalia Mirhoseini is a co-founder of Ricursive Intelligence and an assistant professor of computer science at Stanford, where she leads the Scaling Intelligence lab. Her research focuses on scalable, self-improving AI systems and their underlying computing infrastructure. Her contributions include mixture-of-experts architectures, AlphaChip for AI-assisted chip layout, and test-time scaling of language models. Previously, she worked at Google Brain, Anthropic and Google DeepMind on projects including Gemini and Claude. Her honors include the Okawa Research Grant, Google ML and Systems Junior Faculty Award, and MIT Technology Review’s 35 Under 35 recognition.</p>
         </div>
-		<div class="speaker-bio" id="patel_bio">
-				<div class="img-holder" style="background-image: url(/assets/images/speakers/dylan_patel.png)"></div>
-				<div>
-					<h3 class="keynote-speaker">Dylan Patel</h3>
+      </div>
+      <div class="speaker-bio" id="stoica_bio">
+        <div class="img-holder" style="background-image: url(/assets/images/speakers/ion_stoica.png)"></div>
+        <div>
+          <h3 class="keynote-speaker">Ion Stoica</h3>
           <h5 class="keynote-speaker">Invited Panelist</h5>
-                    <h3>Will Agentic AI Systems Replace System Developers?</h3>
-					<p>Dylan is the Founder, CEO, and Chief Analyst of SemiAnalysis – the preeminent authority on all things AI and semiconductors. Through Dylan’s unwavering commitment to excellence, he has built the firm from the ground up as the recognized authority on the semiconductor supply chain to the cloud ecosystem, machine learning models, and all things in between. Since 2020, SemiAnalysis has transformed its business from a solo venture into a cohesive and focused team to provide breaking news and in-depth analysis for the most strategic, complex, and escalating challenges in the semiconductor industry.
-					</p>
-				</div>
+          <p>Ion Stoica is a professor of electrical engineering and computer sciences at UC Berkeley, where he holds the Xu Bao Chancellor’s Chair and directs SkyLab. His research focuses on cloud computing and AI systems, with past projects including Ray, Apache Spark, Apache Mesos and Chord. He co-founded Anyscale, Databricks and Conviva. He is a member of the National Academy of Engineering, an ACM Fellow and an honorary member of the Romanian Academy. His honors include the IEEE Koji Kobayashi Computers and Communications Award, the Mark Weiser Award and several Test of Time awards.</p>
         </div>
+      </div>
+      <div class="speaker-bio" id="samuel_bio">
+        <div class="img-holder" style="background-image: url(/assets/images/speakers/samuel_kushnir.png)"></div>
+        <div>
+          <h3 class="keynote-speaker">Samuel Kushnir</h3>
+          <h5 class="keynote-speaker">Spotlight 1 (with Kavya Sreedhar)</h5>
+          <h3>Coco: An Agentic Copilot for the Hardware–Software Co-Design Lifecycle</h3>
+          <p>Samuel Kushnir is a software engineer at Google DeepMind working on machine learning systems, model efficiency, and hardware-software co-design. He is the lead author of Coco, an agentic copilot deployed with TPU architects to speed up the hardware-software co-design lifecycle, and of "Design Docs Are All You Need," an ML performance-modeling library that coding agents regenerate from natural-language design docs. His work on LLM efficiency includes CafeQ, a calibration-free quantization method, and OPTIMA, a one-shot pruning method based on quadratic programming.</p>
+        </div>
+      </div>
+      <div class="speaker-bio" id="kavya_bio">
+        <div class="img-holder" style="background-image: url(/assets/images/speakers/kavya_sreedhar.png)"></div>
+        <div>
+          <h3 class="keynote-speaker">Kavya Sreedhar</h3>
+          <h5 class="keynote-speaker">Spotlight 1 (with Samuel Kushnir)</h5>
+          <h3>Coco: An Agentic Copilot for the Hardware–Software Co-Design Lifecycle</h3>
+          <p>Kavya Sreedhar is a senior research scientist at Google working on hardware/software co-design for TPUs. She received her Ph.D. in electrical engineering from Stanford University in 2024, advised by Mark Horowitz, and holds B.S. degrees in electrical engineering and in business, economics, and management from Caltech. Her graduate research on hardware design for cryptography and machine learning was supported by the Knight-Hennessy Graduate Fellowship and the Quad Fellowship.</p>
+        </div>
+      </div>
+      <div class="speaker-bio" id="sethu_bio">
+        <div class="img-holder" style="background-image: url(/assets/images/speakers/sethu_sankaran.jpg)"></div>
+        <div>
+          <h3 class="keynote-speaker">Sethu Sankaran</h3>
+          <h5 class="keynote-speaker">Spotlight 2</h5>
+          <h3>MaxKernel: Agentic Kernel Generation for TPUs</h3>
+          <p>Sethu Sankaran is an AI researcher and engineering leader at Google, where he leads work on long-horizon coding and reasoning tasks. His team works on post-training, reinforcement learning, and coding agents that discover and optimize AI kernels, including JAXBench and MaxKernel, as part of the kernel coding agents in Google Antigravity. Earlier, at Facebook AI, he was the AI tech lead for Automatic Alt Text and built CLAP, a continual learning platform for production models. At Stanford, he worked on computational neuroscience, including co-first-authored work published in Nature.</p>
+        </div>
+      </div>
+      <div class="speaker-bio" id="jennifer_bio">
+        <div class="img-holder" style="background-image: url(/assets/images/speakers/jennifer_zhu.jpg)"></div>
+        <div>
+          <h3 class="keynote-speaker">Jennifer Zhu</h3>
+          <h5 class="keynote-speaker">Spotlight 3</h5>
+          <h3>SpecRouter: Learned Cost-Aware Selection Among Heterogeneous Speculative Drafters</h3>
+          <p>Jennifer Zhu is a Principal Applied Scientist at Microsoft working on efficient AI systems, LLM post-training, low-bit quantization, and agentic AI. Her work focuses on bringing advanced AI models from research to production, with an emphasis on model quality, efficiency, and local inference. Her recent work includes MAI-Code-1.1-Flash, a coding model that runs locally in GitHub Copilot on Windows PCs using low-bit quantization, speculative decoding, and KV-cache management.</p>
+        </div>
+      </div>
+      <div class="speaker-bio" id="ishani_bio">
+        <div class="img-holder" style="background-image: url(/assets/images/speakers/ishani_janveja.jpg)"></div>
+        <div>
+          <h3 class="keynote-speaker">Ishani Janveja</h3>
+          <h5 class="keynote-speaker">Spotlight 4</h5>
+          <h3>Exploiting answer-invariant redundancies in satellite imagery for efficient VLM inference on edge</h3>
+          <p>Ishani Janveja is a Computer Science Ph.D. student at the University of Illinois Urbana-Champaign, advised by Prof. Deepak Vasisht. She builds systems for the physical world with real limits on compute, latency, power, and sensing, spanning satellites, cars, and ambient IoT devices. Her recent work focuses on efficient edge computing and sensing for satellite systems, including RIFT, an adaptive inference system for vision-language models on satellite imagery, and StarLoc (MobiSys 2026), which locates transmitting satellites using a small passive antenna array. Earlier, at Microsoft Research, she developed vision analytics for low-light driver monitoring as part of HAMS, an automated driving-test platform deployed across transport offices in India.</p>
+        </div>
+      </div>
     </section>
+  </div>
 </div>
-</div> -->
 
 <div class="inner clearfix">
 	<section class="main-content overview_section">

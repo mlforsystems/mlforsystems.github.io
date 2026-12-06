@@ -23,11 +23,11 @@ site_title: ML For Systems
           </tr>
           <tr>
             <td style="text-align: right; white-space: nowrap; font-size: 15px;">9:10–9:55 AM</td>
-            <td style="text-align: left"><b>Keynote:</b> Partha (<i>Google</i>)</td>
+            <td style="text-align: left"><a href="index.html#partha_bio"><b>Keynote:</b> Parthasarathy (Partha) Ranganathan</a> (<i>Google</i>)<br/>Centaurs at the Portal: Codesign Powering the Intelligence Era</td>
           </tr>
           <tr>
             <td style="text-align: right; white-space: nowrap; font-size: 15px;">9:55–10:25 AM</td>
-            <td style="text-align: left"><b>Invited:</b> Saibal Mukhopadhyay (<i>Georgia Tech</i>)<br/>Physical Intelligence: Algorithm to Hardware</td>
+            <td style="text-align: left"><a href="index.html#saibal_bio"><b>Invited:</b> Saibal Mukhopadhyay</a> (<i>Georgia Tech</i>)<br/>Physical Intelligence: Algorithm to Hardware</td>
           </tr>
           <tr>
             <td style="text-align: right; white-space: nowrap; font-size: 15px;">10:25–10:40 AM</td>
@@ -35,7 +35,7 @@ site_title: ML For Systems
           </tr>
           <tr>
             <td style="text-align: right; white-space: nowrap; font-size: 15px;">10:40–11:40 AM</td>
-            <td style="text-align: left"><b>Panel:</b> Partha, Saibal, and more</td>
+            <td style="text-align: left"><b>Panel:</b> <a href="index.html#partha_bio">Partha Ranganathan</a>, <a href="index.html#saibal_bio">Saibal Mukhopadhyay</a>, <a href="index.html#azalia_bio">Azalia Mirhoseini</a> (<i>Ricursive</i>), <a href="index.html#stoica_bio">Ion Stoica</a> (<i>UC Berkeley</i>)</td>
           </tr>
           <tr>
             <td style="text-align: right; white-space: nowrap; font-size: 15px;">11:40 AM–12:30 PM</td>
@@ -47,11 +47,11 @@ site_title: ML For Systems
           </tr>
           <tr>
             <td style="text-align: right; white-space: nowrap; font-size: 15px;">1:30–2:15 PM</td>
-            <td style="text-align: left"><b>Keynote or Fireside Chat:</b> Behnam Neyshabur (<i>Mirendil</i>)</td>
+            <td style="text-align: left"><a href="index.html#behnam_bio"><b>Fireside Chat:</b> Behnam Neyshabur</a> (<i>Mirendil</i>)</td>
           </tr>
           <tr>
             <td style="text-align: right; white-space: nowrap; font-size: 15px;">2:15–2:45 PM</td>
-            <td style="text-align: left"><b>Invited:</b> Aditya Akella (<i>UT Austin</i>)<br/>Towards a Learning-Directed Operating System</td>
+            <td style="text-align: left"><a href="index.html#aditya_bio"><b>Invited:</b> Aditya Akella</a> (<i>UT Austin</i>)<br/>Towards a Learning-Directed Operating System</td>
           </tr>
           <tr>
             <td style="text-align: right; white-space: nowrap; font-size: 15px;">2:45–3:00 PM</td>
@@ -59,23 +59,23 @@ site_title: ML For Systems
           </tr>
           <tr>
             <td style="text-align: right; white-space: nowrap; font-size: 15px;">3:00–3:30 PM</td>
-            <td style="text-align: left"><b>Invited:</b> Katherine Lee (<i>OpenAI</i>)<br/>Security in the Age of Agentic AI</td>
+            <td style="text-align: left"><a href="index.html#katherine_bio"><b>Invited:</b> Katherine Lee</a> (<i>OpenAI</i>)<br/>Security in the Age of Agentic AI</td>
           </tr>
           <tr>
             <td style="text-align: right; white-space: nowrap; font-size: 15px;">3:30–3:40 PM</td>
-            <td style="text-align: left"><b>Spotlight 1:</b> Samuel Kushnir &amp; Kavya Sreedhar (<i>Google DeepMind</i>)<br/>Coco: An Agentic Copilot for the Hardware–Software Co-Design Lifecycle</td>
+            <td style="text-align: left"><b>Spotlight 1:</b> <a href="index.html#samuel_bio">Samuel Kushnir</a> &amp; <a href="index.html#kavya_bio">Kavya Sreedhar</a> (<i>Google DeepMind</i>)<br/>Coco: An Agentic Copilot for the Hardware–Software Co-Design Lifecycle</td>
           </tr>
           <tr>
             <td style="text-align: right; white-space: nowrap; font-size: 15px;">3:40–3:50 PM</td>
-            <td style="text-align: left"><b>Spotlight 2:</b> Sethu Sankaran (<i>Google</i>)<br/>MaxKernel: Agentic Kernel Generation for TPUs</td>
+            <td style="text-align: left"><a href="index.html#sethu_bio"><b>Spotlight 2:</b> Sethu Sankaran</a> (<i>Google</i>)<br/>MaxKernel: Agentic Kernel Generation for TPUs</td>
           </tr>
           <tr>
             <td style="text-align: right; white-space: nowrap; font-size: 15px;">3:50–4:00 PM</td>
-            <td style="text-align: left"><b>Spotlight 3:</b> Jennifer Zhu (<i>Microsoft</i>)<br/>SpecRouter: Learned Cost-Aware Selection Among Heterogeneous Speculative Drafters</td>
+            <td style="text-align: left"><a href="index.html#jennifer_bio"><b>Spotlight 3:</b> Jennifer Zhu</a> (<i>Microsoft</i>)<br/>SpecRouter: Learned Cost-Aware Selection Among Heterogeneous Speculative Drafters</td>
           </tr>
           <tr>
             <td style="text-align: right; white-space: nowrap; font-size: 15px;">4:00–4:10 PM</td>
-            <td style="text-align: left"><b>Spotlight 4:</b> Ishani Janveja (<i>UIUC</i>)<br/>Exploiting answer-invariant redundancies in satellite imagery for efficient VLM inference on edge</td>
+            <td style="text-align: left"><a href="index.html#ishani_bio"><b>Spotlight 4:</b> Ishani Janveja</a> (<i>UIUC</i>)<br/>Exploiting answer-invariant redundancies in satellite imagery for efficient VLM inference on edge</td>
           </tr>
           <tr>
             <td style="text-align: right; white-space: nowrap; font-size: 15px;">4:10–5:00 PM</td>
