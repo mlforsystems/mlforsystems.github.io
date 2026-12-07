@@ -18,12 +18,16 @@ site_title: ML For Systems
         </thead>
         <tbody>
           <tr>
-            <td style="text-align: right; white-space: nowrap; font-size: 15px;">9:00–9:10 AM</td>
+            <td style="text-align: right; white-space: nowrap; font-size: 15px;">8:30–8:40 AM</td>
             <td style="text-align: left">Opening Remarks</td>
           </tr>
           <tr>
-            <td style="text-align: right; white-space: nowrap; font-size: 15px;">9:10–9:55 AM</td>
-            <td style="text-align: left"><a href="index.html#partha_bio"><b>Keynote:</b> Parthasarathy (Partha) Ranganathan</a> (<i>Google</i>)<br/>Centaurs at the Portal: Codesign Powering the Intelligence Era</td>
+            <td style="text-align: right; white-space: nowrap; font-size: 15px;">8:40–9:25 AM</td>
+            <td style="text-align: left"><a href="index.html#partha_bio"><b>Keynote:</b> Partha Ranganathan</a> (<i>Google</i>)<br/>Codesign Powering the Intelligence Era</td>
+          </tr>
+          <tr>
+            <td style="text-align: right; white-space: nowrap; font-size: 15px;">9:25–9:55 AM</td>
+            <td style="text-align: left"><a href="index.html#ansel_bio"><b>Invited:</b> Jason Ansel</a> (<i>Meta</i>)<br/>High-Level Kernel Programming Meets Agents and Megakernels</td>
           </tr>
           <tr>
             <td style="text-align: right; white-space: nowrap; font-size: 15px;">9:55–10:25 AM</td>
@@ -35,7 +39,7 @@ site_title: ML For Systems
           </tr>
           <tr>
             <td style="text-align: right; white-space: nowrap; font-size: 15px;">10:40–11:40 AM</td>
-            <td style="text-align: left"><b>Panel:</b> <a href="index.html#partha_bio">Partha Ranganathan</a>, <a href="index.html#saibal_bio">Saibal Mukhopadhyay</a>, <a href="index.html#azalia_bio">Azalia Mirhoseini</a> (<i>Ricursive</i>), <a href="index.html#stoica_bio">Ion Stoica</a> (<i>UC Berkeley</i>)</td>
+            <td style="text-align: left"><b>Panel:</b> <a href="index.html#azalia_bio">Azalia Mirhoseini</a> (<i>Ricursive</i>), <a href="index.html#stoica_bio">Ion Stoica</a> (<i>UC Berkeley</i>), <a href="index.html#partha_bio">Partha Ranganathan</a> (<i>Google</i>), <a href="index.html#saibal_bio">Saibal Mukhopadhyay</a> (<i>Georgia Tech</i>)</td>
           </tr>
           <tr>
             <td style="text-align: right; white-space: nowrap; font-size: 15px;">11:40 AM–12:30 PM</td>
