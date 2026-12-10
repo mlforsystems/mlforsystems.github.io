@@ -9,7 +9,7 @@ site_title: ML For Systems
     <section class="main-content">
       <h2 id="speakers">Speakers</h2>
       <div class="speaker-bio" id="partha_bio">
-        <div class="img-holder" style="background-image: url(/assets/images/speakers/partha_ranganathan.png); background-position: center 20%;"></div>
+        <div class="img-holder" style="background-image: url(/assets/images/speakers/partha_ranganathan_2026.jpg); background-position: center 20%;"></div>
         <div>
           <h3 class="keynote-speaker">Parthasarathy (Partha) Ranganathan</h3>
           <h5 class="keynote-speaker">Keynote Speaker; Panelist</h5>
@@ -24,16 +24,20 @@ site_title: ML For Systems
           <h3 class="keynote-speaker">Jason Ansel</h3>
           <h5 class="keynote-speaker">Invited Talk</h5>
           <h3>High-Level Kernel Programming Meets Agents and Megakernels</h3>
-          <p>Jason Ansel works on PyTorch at Meta, where he started TorchDynamo and TorchInductor, the compiler technologies at the heart of PyTorch 2.0. His recent work includes Helion, a Python-embedded language for developing portable, high-performance machine learning kernels. Before Meta, he helped build a deep learning platform at GoDaddy, which he joined through its acquisition of Locu. He received his PhD from MIT CSAIL, where he developed OpenTuner, an extensible autotuning framework, and PetaBricks, a programming language that exposes algorithmic choices to an autotuner.</p>
+          <p><b>Abstract:</b> Helion is a high-level, Python-embedded kernel DSL that delivers state-of-the-art performance with significantly less code than low-level kernel languages. This talk introduces Helion’s programming model, integrated autotuner, and multiple hardware backends, including Triton, CuTe DSL, and Pallas.</p>
+          <p>We explore how agentic hillclimbing can optimize the compiler itself, rather than individual kernels, amortizing the cost of agentic optimization across many workloads. We also introduce Helion’s automatic megakernel support, which uses compiler-driven dependency analysis and scheduling to combine multiple computations into persistent kernels for low-latency inference.</p>
+          <p>Finally, we discuss how agents are changing the economics of compiler development, shifting work from humans to agents and ultimately from agents to reusable compiler automation.</p>
+          <p><b>Bio:</b> Jason Ansel works on PyTorch at Meta, where he started TorchDynamo and TorchInductor, the compiler technologies at the heart of PyTorch 2.0. His recent work includes Helion, a Python-embedded language for developing portable, high-performance machine learning kernels. Before Meta, he helped build a deep learning platform at GoDaddy, which he joined through its acquisition of Locu. He received his PhD from MIT CSAIL, where he developed OpenTuner, an extensible autotuning framework, and PetaBricks, a programming language that exposes algorithmic choices to an autotuner.</p>
         </div>
       </div>
       <div class="speaker-bio" id="saibal_bio">
-        <div class="img-holder" style="background-image: url(/assets/images/speakers/saibal_mukhopadhyay.jpg)"></div>
+        <div class="img-holder" style="background-image: url(/assets/images/speakers/saibal_mukhopadhyay.jpg); background-position: center 20%;"></div>
         <div>
           <h3 class="keynote-speaker">Saibal Mukhopadhyay</h3>
           <h5 class="keynote-speaker">Invited Talk; Panelist</h5>
           <h3>Physical Intelligence: Algorithm to Hardware</h3>
-          <p>Saibal Mukhopadhyay is the Joseph M. Pettit Professor of Electrical and Computer Engineering at Georgia Tech and director of CogniSense, an SRC/DARPA research center on cognitive multispectral sensing. His research integrates algorithms, architectures, circuits and emerging technologies to build intelligent, energy-efficient and secure systems. He earned his PhD from Purdue University in 2006. An IEEE Fellow, he has received the NSF CAREER Award, the Office of Naval Research Young Investigator Award, and multiple best paper awards. His research has resulted in more than 300 peer-reviewed publications and five US patents.</p>
+          <p><b>Abstract:</b> Physical intelligence requires autonomous systems to continuously perceive, interpret, and interact with the physical world in real time, often under stringent energy, latency, and resource constraints. Realizing such intelligence demands fundamentally new algorithmic and hardware architectures that transcend conventional sensing and computing paradigms. This talk will discuss sequence processing models for real-time multimodal perception, coupled with all-analog computing fabrics for energy-efficient and low-latency execution. Finally, we will explore the feasibility of closed-loop adaptation of sensing and computing pipelines, where evolving environmental context and perception outcomes dynamically guide resource allocation, enabling responsive, robust, and energy-efficient physical intelligence.</p>
+          <p><b>Bio:</b> Saibal Mukhopadhyay is the Joseph M. Pettit Professor of Electrical and Computer Engineering at Georgia Tech and director of CogniSense, an SRC/DARPA research center on cognitive multispectral sensing. His research integrates algorithms, architectures, circuits and emerging technologies to build intelligent, energy-efficient and secure systems. He earned his PhD from Purdue University in 2006. An IEEE Fellow, he has received the NSF CAREER Award, the Office of Naval Research Young Investigator Award, and multiple best paper awards. His research has resulted in more than 300 peer-reviewed publications and five US patents.</p>
         </div>
       </div>
       <div class="speaker-bio" id="behnam_bio">
@@ -48,7 +52,7 @@ site_title: ML For Systems
         <div class="img-holder" style="background-image: url(/assets/images/speakers/aditya_akella.jpg)"></div>
         <div>
           <h3 class="keynote-speaker">Aditya Akella</h3>
-          <h5 class="keynote-speaker">Invited Talk</h5>
+          <h5 class="keynote-speaker">Invited Talk (Remote)</h5>
           <h3>Towards a Learning-Directed Operating System</h3>
           <p><b>Abstract:</b> Modern applications run on increasingly heterogeneous and dynamic platforms, yet today’s operating systems (OSes) still rely on rigid, locally optimized techniques that are manually designed, weakly coordinated, and slow to adapt. As a result, even when resources are plentiful, performance and tail latency are often dominated by poor policy choices rather than fundamental hardware limits.</p>
           <p>To address this, we are building LDOS, a Learning-Directed Operating System that treats decision-making design as a data-driven, system-wide optimization problem. In contrast to Linux, where mechanisms and policies are tightly entangled and global system state is difficult to observe or act upon, LDOS is designed from the ground up to expose rich observability, support fast feedback loops, and enable coordinated and trustworthy machine-learned control.</p>
@@ -56,13 +60,13 @@ site_title: ML For Systems
           <p><b>Bio:</b> Aditya Akella is a Professor and Regents Chair in Computer Sciences at UT Austin and a Research Scientist at Meta. His research focuses on computer systems and their intersection with machine learning and formal methods. He leads the NSF CISE Expedition on Learning-Directed Operating Systems and serves as Founding Director of the InfraAI @ UT Center. Aditya’s work has influenced the infrastructure of large-scale online services and has been recognized with honors including ACM Fellow, SIGCOMM and IMC Test of Time Awards, the SIGCOMM Rising Star Award, the IRTF Applied Networking Research Prize, the NSF CAREER Award, and multiple best paper awards.</p>
         </div>
       </div>
-      <div class="speaker-bio" id="katherine_bio">
-        <div class="img-holder" style="background-image: url(/assets/images/speakers/katherine_lee.jpg)"></div>
+      <div class="speaker-bio" id="aakanksha_bio">
+        <div class="img-holder" style="background-image: url(/assets/images/speakers/aakanksha_chowdhery.png); background-position: center 20%;"></div>
         <div>
-          <h3 class="keynote-speaker">Katherine Lee</h3>
+          <h3 class="keynote-speaker">Aakanksha Chowdhery</h3>
           <h5 class="keynote-speaker">Invited Talk</h5>
-          <h3>Security in the Age of Agentic AI</h3>
-          <p>Katherine is a researcher at OpenAI. Her work has provided essential empirical evidence and measurement for grounding discussions around concerns that language models infringe copyright, and about how language models can respect an individual's right to privacy and control of their data. Additionally, she has developed large language models (T5), developed methods of reducing memorization, and studied the impact of data curation on model development. Her work has been highly awarded at venues like NeurIPS, ICML, ICLR, and USENIX.</p>
+          <h3>Building Self Improving AI Systems</h3>
+          <p>Aakanksha Chowdhery is an adjunct professor at Stanford University, where she co-teaches CS329A on self-improving AI agents. Her research focuses on using reinforcement learning to develop autonomous, self-improving language model agents. At Google, she led the development of the 540-billion-parameter PaLM model, was a lead researcher on Gemini, and contributed to Pathways, PaLM-E, and MedPaLM. She served as a program chair for MLSys 2026 and received Outstanding Paper Awards at MLSys in 2022 and 2023. She holds a PhD in electrical engineering from Stanford and received the 2012 Paul Baran Marconi Young Scholar Award.</p>
         </div>
       </div>
       <div class="speaker-bio" id="azalia_bio">

@@ -55,7 +55,7 @@ site_title: ML For Systems
           </tr>
           <tr>
             <td style="text-align: right; white-space: nowrap; font-size: 15px;">2:15–2:45 PM</td>
-            <td style="text-align: left"><a href="index.html#aditya_bio"><b>Invited:</b> Aditya Akella</a> (<i>UT Austin</i>)<br/>Towards a Learning-Directed Operating System</td>
+            <td style="text-align: left"><a href="index.html#aditya_bio"><b>Invited (Remote):</b> Aditya Akella</a> (<i>UT Austin</i>)<br/>Towards a Learning-Directed Operating System</td>
           </tr>
           <tr>
             <td style="text-align: right; white-space: nowrap; font-size: 15px;">2:45–3:00 PM</td>
@@ -63,7 +63,7 @@ site_title: ML For Systems
           </tr>
           <tr>
             <td style="text-align: right; white-space: nowrap; font-size: 15px;">3:00–3:30 PM</td>
-            <td style="text-align: left"><a href="index.html#katherine_bio"><b>Invited:</b> Katherine Lee</a> (<i>OpenAI</i>)<br/>Security in the Age of Agentic AI</td>
+            <td style="text-align: left"><a href="index.html#aakanksha_bio"><b>Invited:</b> Aakanksha Chowdhery</a> (<i>Stanford</i>)<br/>Building Self Improving AI Systems</td>
           </tr>
           <tr>
             <td style="text-align: right; white-space: nowrap; font-size: 15px;">3:30–3:40 PM</td>
